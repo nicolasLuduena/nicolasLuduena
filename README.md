@@ -12,8 +12,7 @@ I'm a senior full-stack engineer at [TxPipe](https://txpipe.io/), working across
 - **[Midnight asset tokenization](https://github.com/nicolasLuduena/2025-hackathon-midnight)** — a second-place 2025 hackathon project for private real-world asset ownership and trading.
 
 ## Working with
-
-Rust · TypeScript · Cardano · Midnight · React · Node.js · PostgreSQL · Kubernetes · Terraform
+Cardano · Midnight
 
 ## Elsewhere
 
